@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Polityka prywatności – CzytAI</title>
+    <link rel="icon" href="logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Treść jak w store/privacy-policy.md (specs/011 Historia 3 pkt 2). Zmieniasz jedno – zmień drugie. -->
+    <main>
+      <p><a href="./">← CzytAI</a></p>
+      <h1>Polityka prywatności: CzytAI – czytaj na głos</h1>
+      <p>
+        Obowiązuje od: 15 grudnia 2026 r. (wersja 1.0.0)<br />
+        Wydawca: mtgrey.dev · kontakt: <a href="mailto:mtgrey.dev@gmail.com">mtgrey.dev@gmail.com</a>
+      </p>
+
+      <p>
+        <strong>Rozszerzenie nie zbiera żadnych danych.</strong> Wydawca nie otrzymuje treści stron,
+        zaznaczeń, historii przeglądania, ustawień, słownika wymowy ani informacji o tym, jak i kiedy
+        korzystasz z rozszerzenia. Nie ma kont, telemetrii, analityki, reklam ani plików cookie. Rozszerzenie
+        nie sprzedaje i nie przekazuje danych nikomu.
+      </p>
+
+      <h2>Co dzieje się na Twoim urządzeniu</h2>
+      <ul>
+        <li>
+          <strong>Treść strony.</strong> Gdy sam uruchomisz czytanie (ikona, skrót klawiszowy albo menu
+          kontekstowe), rozszerzenie odczytuje tekst bieżącej strony, zaznaczenia lub wskazanego fragmentu i
+          zamienia go na mowę modelem dołączonym do paczki. Tekst i dźwięk istnieją tylko w pamięci
+          przeglądarki, nie są zapisywane ani wysyłane.
+        </li>
+        <li>
+          <strong>Miejsce kliknięcia prawym przyciskiem.</strong> Na stronach internetowych działa mały
+          skrypt, który zapamiętuje w pamięci karty, w którym miejscu tekstu ostatnio kliknięto prawym
+          przyciskiem. Służy tylko poleceniu „Czytaj na głos od tego miejsca”. Nie czyta nic więcej, nie jest
+          zapisywany i znika po zamknięciu lub przeładowaniu strony.
+        </li>
+        <li>
+          <strong>Ustawienia i słownik wymowy.</strong> Ustawienia czytania (m.in. głos, tempo, podświetlanie,
+          kolory, wygląd paska, zakres, profile stron) oraz Twoje wpisy w słowniku wymowy są zapisywane w
+          <code>chrome.storage.sync</code>. Jeśli masz włączoną synchronizację w Chrome, przeglądarka przenosi
+          je między Twoimi urządzeniami przez Twoje konto Google na zasadach Google; wydawca nie ma do nich
+          dostępu. Eksport słownika zapisuje plik tylko tam, gdzie wskażesz; import czyta tylko plik, który
+          sam wybierzesz.
+        </li>
+        <li>
+          <strong>Wybór układu strony w bieżącej sesji.</strong> Gdy ręcznie wymusisz rodzaj strony (np.
+          „artykuł”), wybór jest trzymany w <code>chrome.storage.session</code> – tylko w pamięci
+          przeglądarki, bez synchronizacji, i znika po jej zamknięciu.
+        </li>
+        <li>Usunięcie rozszerzenia usuwa wszystkie te dane z urządzenia.</li>
+      </ul>
+
+      <h2>Połączenia sieciowe</h2>
+      <p>
+        Rozszerzenie nie nawiązuje połączeń sieciowych. Model mowy, słowniki i cały wykonywany kod są w
+        paczce. Ekran „O rozszerzeniu” zawiera odnośniki do zewnętrznych stron (model, licencje); otwierają
+        się tylko po Twoim kliknięciu i obowiązują tam polityki tych serwisów.
+      </p>
+
+      <h2>Zmiany i kontakt</h2>
+      <p>
+        Zmiany tej polityki będą publikowane pod tym samym adresem z nową datą. Pytania:
+        <a href="mailto:mtgrey.dev@gmail.com">mtgrey.dev@gmail.com</a>
+      </p>
+
+      <hr />
+
+      <section lang="en">
+        <h2 id="en">Privacy policy (English)</h2>
+        <p>
+          Effective: 15 December 2026 (version 1.0.0) · Publisher: mtgrey.dev · Contact:
+          <a href="mailto:mtgrey.dev@gmail.com">mtgrey.dev@gmail.com</a>
+        </p>
+        <p>
+          <strong>This extension collects no data.</strong> The publisher receives no page content,
+          selections, browsing history, settings, pronunciation dictionary or usage information. There are no
+          accounts, telemetry, analytics, ads or cookies, and nothing is sold or shared.
+        </p>
+        <ul>
+          <li>
+            <strong>Page content</strong> is read only when you start reading (icon, keyboard shortcut or
+            context menu). It is turned into speech by a model bundled with the extension, kept in browser
+            memory only, and never stored or sent.
+          </li>
+          <li>
+            <strong>Right-click position:</strong> a small script on web pages remembers, in the tab's memory,
+            where you last right-clicked in the text, solely for “read aloud from here”. It is not stored and
+            disappears when the page is closed or reloaded.
+          </li>
+          <li>
+            <strong>Settings and pronunciation dictionary</strong> are stored in
+            <code>chrome.storage.sync</code>. If Chrome sync is on, the browser syncs them through your Google
+            account under Google's terms; the publisher has no access. Dictionary export writes a file only
+            where you choose; import reads only a file you pick.
+          </li>
+          <li>
+            <strong>Per-session page layout choice</strong> is kept in
+            <code>chrome.storage.session</code> (memory only, not synced, cleared when the browser closes).
+          </li>
+          <li>Removing the extension deletes all of this data from the device.</li>
+          <li>
+            <strong>Network:</strong> the extension makes no network connections. Links on the “About” screen
+            open only when you click them.
+          </li>
+        </ul>
+        <p>Changes to this policy will be published at the same address with a new date.</p>
+      </section>
+
+      <footer>CzytAI · wydawca: mtgrey.dev</footer>
+    </main>
+  </body>
+</html>
